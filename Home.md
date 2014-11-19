@@ -1,1 +1,3 @@
 Welcome to the OpenCart-Overclocked wiki!
+
+Opencart Overclocked is the result of many hours of development. The core files are based on the very stable OpenCart v1.5.6.4 release, updated with most of the latest commits and bug fixes from the OpenCart 1.5.x Master. It is compatible with the vast majority of add-ons and extensions available for OpenCart v1.5.6.x. However it is NOT compatible with custom themes and templates, simply because the new additions are too numerous, and consequently, templates will inevitably be missing pages and language definitions. Still, this is a small compromise to make when the list of new features and improvements is so great!
